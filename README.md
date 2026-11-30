@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 # DTC ML Homework
 
@@ -74,7 +74,8 @@ flowchart TD
 
 | File | Purpose |
 |------|---------|
-| `HW_03.ipynb` | Homework notebook |
+| `HW_03.ipynb` | Homework 3 notebook |
+| `08-deep-learning/` | Homework 8 deep learning (PyTorch) |
 | `README.md` | Project overview |
 
 ---
@@ -94,3 +95,4 @@ jupyter notebook HW_03.ipynb
 
 **Mounir Gmamsi**  
 [Portfolio](https://mounir-gmamsi.netlify.app/) · [GitHub](https://github.com/Mr-Gms-33) · [LinkedIn](https://www.linkedin.com/in/mounir-gmamsi-1595951b3)
+
