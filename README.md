@@ -77,6 +77,7 @@ flowchart TD
 | `HW_03.ipynb` | Homework 3 notebook |
 | `08-deep-learning/` | Homework 8 deep learning (PyTorch) |
 | `09-serverless/` | Homework 9 serverless ONNX Lambda |
+| `10-kubernetes/` | Homework 10 Kubernetes model serving |
 | `README.md` | Project overview |
 
 ---
